@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="16dp">
+
+        <TextView
+            android:id="@+id/preferencesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preferences"
+            android:textColor="#000000"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium" />
+
+        <ImageView
+            android:id="@+id/preferencesIcon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentEnd="true"
+            android:src="@drawable/gear" />
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchDoNotDisturb"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Do Not Disturb"
+        android:textSize="16sp"
+        android:textColor="#333"
+        android:padding="12dp" />
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchSilent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Silent Mode"
+        android:textSize="16sp"
+        android:textColor="#333"
+        android:padding="12dp" />
+
+
+    <androidx.appcompat.widget.SwitchCompat
+        android:id="@+id/switchVibrate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enable Vibrate"
+        android:textSize="16sp"
+        android:textColor="#333"
+        android:padding="12dp" />
+
+    <!-- Time input -->
+    <EditText
+        android:id="@+id/minuteInput"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="16dp"
+        android:hint="Enter time in minutes (max 20)"
+        android:inputType="number"
+        android:maxLength="2"
+        android:padding="12dp"
+        android:textColor="#000000"
+        android:textSize="16sp" />
+
+    <Button
+        android:layout_marginTop="10dp"
+        android:id="@+id/button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Set Time" />
+
+
+</LinearLayout>

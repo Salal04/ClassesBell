@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_act2"
+    app:startDestination="@id/daysList">
+
+    <fragment
+        android:id="@+id/daysList"
+        android:name="com.example.classesbell.DaysList"
+        android:label="DaysList" >
+        <action
+            android:id="@+id/action_daysList_to_addDay"
+            app:destination="@id/addDay" />
+        <action
+            android:id="@+id/action_daysList_to_subjectList"
+            app:destination="@id/subjectList" />
+    </fragment>
+    <fragment
+        android:id="@+id/addDay"
+        android:name="com.example.classesbell.addDay"
+        android:label="addDay" >
+        <action
+            android:id="@+id/action_addDay_to_addSubject"
+            app:destination="@id/addSubject" />
+    </fragment>
+    <fragment
+        android:id="@+id/subjectList"
+        android:name="com.example.classesbell.SubjectList"
+        android:label="fragment_subject_list"
+        tools:layout="@layout/fragment_subject_list" >
+        <action
+            android:id="@+id/action_subjectList_to_addSubject"
+            app:destination="@id/addSubject" />
+    </fragment>
+    <fragment
+        android:id="@+id/addSubject"
+        android:name="com.example.classesbell.addSubject"
+        android:label="addSubject" >
+        <action
+            android:id="@+id/action_addSubject_to_subjectList"
+            app:destination="@id/subjectList" />
+    </fragment>
+</navigation>
